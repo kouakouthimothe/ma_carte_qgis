@@ -1,0 +1,1 @@
+var json_CANALISATION_EAU_6 = {"type":"FeatureCollection","name":"CANALISATION_EAU_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"ID":"w839085664","SOURCE":"OpenStreetMap","DATE_MAJ":"2020-08-20"},"geometry":{"type":"MultiLineString","coordinates":[[[-6.6341373,5.7855153],[-6.6332585,5.7854984]]]}}]}
